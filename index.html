@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -22,7 +23,6 @@
 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="hero">
     <img src="logo.png" alt="Dragon Studio Logo" class="logo" />
     <h1 class="title">DRAGON STUDIO</h1>
@@ -32,31 +32,35 @@
   <main id="main">
     <section class="about">
       <h2>About Us</h2>
-      <p>
-        At Dragon Studio, we create immersive games and intelligent applications that redefine
-        innovation and creativity. We blend art, technology, and vision to craft experiences that
-        inspire the next generation of digital products.
-      </p>
+      <p>At Dragon Studio, we create immersive games and intelligent applications that redefine innovation and
+        creativity. We blend art, technology, and vision to craft experiences that inspire the next generation of
+        digital products.</p>
     </section>
 
     <section class="projects">
       <h2>Our Creations</h2>
-      <p>
-        Our apps and games are <strong>coming soon</strong>. Stay tuned for something extraordinary.
-      </p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 30px;">
+        <a href="mazerunner.html"
+          style="text-decoration: none; color: white; text-align: center; transition: transform 0.3s ease;">
+          <img src="mazerunner.jpg" alt="MazeRunner"
+            style="width: 150px; height: 150px; border-radius: 24px; box-shadow: 0 0 20px rgba(0, 255, 255, 0.3); transition: transform 0.3s ease, box-shadow 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 0 30px rgba(0, 255, 255, 0.6)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 0 20px rgba(0, 255, 255, 0.3)';" />
+          <p style="margin-top: 15px; font-weight: 600; font-size: 1.1rem;">MazeRunner</p>
+        </a>
+      </div>
     </section>
 
     <section class="contact">
       <h2>Contact</h2>
-      <p>
-        For collaborations or inquiries, reach out to us at
-        <a href="mailto:dragonstudio.global@gmail.com">dragonstudio.global@gmail.com</a>.
-      </p>
+      <p>For collaborations or inquiries, reach out to us at <a
+          href="mailto:contact@dragonstudio.dev">contact@dragonstudio.dev</a>.</p>
     </section>
   </main>
 
   <footer>
-    <p>© 2025 Dragon Studio | Founded by Jithin S. S.</p>
+    <p>© 2025 Dragon Studio | Founded by Jithin S. S. | <a href="privacy.html">Privacy Policy</a></p>
   </footer>
 </body>
+
 </html>
